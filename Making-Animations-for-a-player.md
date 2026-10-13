@@ -1,10 +1,10 @@
-# Making Animations for a player
+# Making Animations for a Player
 
 ## Creating and defining an animation
 
-To make an animation, first create an animation JSON file, preferably from Blockbench's Bedrock Entity mode.
-For this page, let's assume i made an animation called wave.
-Every player animation has to have 7 bones:
+To make an animation, first create an animation JSON file or import a .glb or .gltf file, preferably from Blockbench's Bedrock Entity mode.
+For this page, let's assume I made an animation called wave.
+Every player animation has 7 bones:
 1. right_leg
 2. left_leg
 3. body
@@ -46,18 +46,20 @@ The code for this would be,
 	}
 }
 ```
-"animation_length" measures the Animations's length in seconds.
+"animation_length" measures the animation's length in seconds.
 "force_third_person" decides if the client forces third person on the player.
-"relative" determines if the camera bone's position is relative to the world coords or not
+"relative" determines if the camera bone's position is relative to the player or not
+Always use lowercase IDs.
 ## Playing the Animation
 
-To Play the Animation, you can run `/animation <modid>:<your animation> forcethirdperson`
+To play the Animation, you can run `/animation <modid>:<your animation> thirdperson`
 
 Or by running it in code:
 ```
 public final class MyAnimations {
-    public static final Animation <animation> = Animation.init("yourmodid:animationName")
+    public static final Animation <animation> = Animation.init("yourmodid:animationame")
             .forceThirdPerson(true);          // optional, same as the JSON flag
+            .cameraFollowsPlayer("right_arm"); // Also optional, replace right_arm with something else
 }
 
 // when you want it to play (server or client):
@@ -65,4 +67,5 @@ MyAnimations.<animation>.play(player);
 MyAnimations.<animation>.stop(player);
 MyAnimations.<animation>.isPlaying(player);
 ```
+isPlaying returns a Bool value.
 
