@@ -13,7 +13,7 @@ Every player animation has 7 bones:
 6. head
 7. camera
 Note: only 3rd-person animations currently work.
-The JSON file should be at src/main/resources/assets/<modid>/animationlib/animations/
+The JSON file should be at `src/main/resources/assets/<modid>/animationlib/animations/`
 The code for this would be, 
 ```
 {
