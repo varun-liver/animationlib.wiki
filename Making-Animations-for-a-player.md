@@ -56,6 +56,8 @@ To play the Animation, you can run `/animation <modid>:<your animation> thirdper
 
 Or by running it in code:
 ```
+import com.animationlib.api.Animation;
+
 public final class MyAnimations {
     public static final Animation <animation> = Animation.init("yourmodid:animationame")
             .forceThirdPerson(true);          // optional, same as the JSON flag
