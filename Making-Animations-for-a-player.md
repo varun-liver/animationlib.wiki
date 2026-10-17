@@ -48,7 +48,9 @@ The code for this would be,
 ```
 "animation_length" measures the animation's length in seconds.
 "force_third_person" decides if the client forces third person on the player.
-"relative" determines if the camera bone's position is relative to the player or not
+"relative" determines if the camera bone's position is relative to the player or not.
+"cameraFollowsPlayer" decides what bone the camera follows.
+"hideInventory" hides the inventory and hotbar.
 Always use lowercase IDs.
 ## Playing the Animation
 
