@@ -30,10 +30,10 @@ Listed here are all the bones for every mob this mod supports:
     * animal.polarbear.PolarBear(and baby)
 * Other quadruped animals
 
-animal.turtle.Turtle: head, body, right_front_leg, left_front_leg, right_hind_leg, left_hind_leg, egg_belly
-animal.turtle.Turtle (baby) : head, body, right_front_leg, left_front_leg, right_hind_leg, left_hind_leg
-animal.cow.Cow (cold variant, adult) : head, body, right_front_leg, left_front_leg, right_hind_leg, left_hind_leg, left_horn, right_horn
-animal.goat.Goat : head, body, right_front_leg, left_front_leg, right_hind_leg, left_hind_leg, nose, left_horn, right_horn
-animal.goat.Goat (baby) : head, body, right_front_leg, left_front_leg, right_hind_leg, left_hind_leg, left_horn, right_horn, left_ear, right_ear and HeadMain under head
+    * animal.turtle.Turtle: head, body, right_front_leg, left_front_leg, right_hind_leg, left_hind_leg, egg_belly
+    * animal.turtle.Turtle (baby) : head, body, right_front_leg, left_front_leg, right_hind_leg, left_hind_leg
+    * animal.cow.Cow (cold variant, adult) : head, body, right_front_leg, left_front_leg, right_hind_leg, left_hind_leg, left_horn, right_horn
+    * animal.goat.Goat : head, body, right_front_leg, left_front_leg, right_hind_leg, left_hind_leg, nose, left_horn, right_horn
+    * animal.goat.Goat (baby) : head, body, right_front_leg, left_front_leg, right_hind_leg, left_hind_leg, left_horn, right_horn, left_ear, right_ear and HeadMain under head
 * Decoration
     * decoration.ArmorStand: base_plate, body, hat, head, left_arm, right_arm, left_leg, right_leg, left_body_stick, right_body_stick, shoulder_stick
