@@ -51,8 +51,8 @@ The code for this would be,
 * "relative" determines if the camera bone's position is relative to the player or not.
 * "cameraFollowsPlayer" decides what bone the camera follows.
 * "hideInventory" hides the inventory and hotbar.
-* "item:<id>" allows a bone called item to be animated.
-* "itemnum:<int>" makes a bone called item to be animated, looking like the <num> item in your inventory
+* "item:\<itemid\>" allows a bone called item to be animated.
+* "itemnum:\<int\>" makes a bone called item to be animated, looking like the <num> item in your inventory
 * Always use lowercase IDs.
 ## Playing the Animation
 
