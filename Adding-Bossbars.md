@@ -33,7 +33,13 @@ Calling again with the same id updates that bar instead of adding a second one.
 Put a PNG at `assets/<modid>/animationlib/bossbar/<imagename>.png`. It is drawn 182 px wide
 (height follows its proportions): bright where the bar is full, dimmed where it is empty.
 If the image is missing, the vanilla bar is shown.
-
+### Layers
+To add Layers, name your image files in this way:
+```
+<name>layer<number>.png
+```
+Layer 0 is the bottom, the last layer is the top.
+PNG files are needed.
 ### With the command (operators only)
 
 ```
